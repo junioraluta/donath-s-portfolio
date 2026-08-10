@@ -10,8 +10,8 @@ import { StaggerContainer, StaggerItem } from '../components/motion/StaggerConta
 
 const experiences = [
   {
-    company: 'Emagination Power Consulting Ltd',
-    role: 'Business Development & Operations Officer Consultant',
+    company: 'Exact Manpower Consulting Ltd',
+    role: 'Business Development & Operations Consultant',
     period: 'Aug 2025 — Present',
     description: 'Supporting business growth and operational delivery in a consulting environment.',
     achievements: [
@@ -23,7 +23,7 @@ const experiences = [
   },
   {
     company: 'Touch Health',
-    role: 'Operations Assistant',
+    role: 'Operations/Field Specialist',
     period: 'May 2019 — Dec 2024',
     description: 'Provided comprehensive operational support across logistics, procurement, finance, and data management for health-focused programs.',
     achievements: [

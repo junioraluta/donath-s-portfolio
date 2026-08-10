@@ -55,7 +55,7 @@ const Resume = () => {
       />
 
       {/* Download CTA at top */}
-      <section className="py-10 bg-gray-light border-b border-gray-200">
+    {/*  <section className="py-10 bg-gray-light border-b border-gray-200">
         <div className="container-main max-w-4xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <p className="text-body font-medium text-dark mb-1">
@@ -70,7 +70,7 @@ const Resume = () => {
             Download Full CV
           </Button>
         </div>
-      </section>
+      </section> */}
 
       <section className="section-lg bg-white">
         <div className="container-main max-w-4xl">
@@ -189,10 +189,10 @@ const Resume = () => {
                 The full CV includes detailed responsibilities, key achievements,
                 donor-funded program details, and professional references.
               </p>
-              <Button variant="primary" href="/documents/Donath_John_CV.pdf" download="Donath_John_CV.pdf">
+              {/*<Button variant="primary" href="/documents/Donath_John_CV.pdf" download="Donath_John_CV.pdf">
                 <Download size={18} className="mr-2" aria-hidden="true" />
                 Download Full CV
-              </Button>
+              </Button>*/}
             </div>
           </FadeIn>
         </div>

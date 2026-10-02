@@ -19,6 +19,12 @@ const contactInfo = [
     href: 'mailto:donathj8@gmail.com',
   },
   {
+    title: 'Phone',
+    value: '0744635911',
+    icon: Clock,
+    href: null,
+  },
+  {
     title: 'LinkedIn',
     value: 'Donath John',
     icon: Globe,

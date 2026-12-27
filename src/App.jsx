@@ -9,6 +9,7 @@ import About from './pages/About'
 import Experience from './pages/Experience'
 import Impact from './pages/Impact'
 import Insights from './pages/Insights'
+import DataPipelineArticle from './pages/DataPipelineArticle'
 import Resume from './pages/Resume'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
@@ -35,6 +36,7 @@ const App = () => {
           <Route path="/experience" element={<PageTransition><Experience /></PageTransition>} />
           <Route path="/impact" element={<PageTransition><Impact /></PageTransition>} />
           <Route path="/insights" element={<PageTransition><Insights /></PageTransition>} />
+          <Route path="/insights/how-the-data-pipeline-works" element={<PageTransition><DataPipelineArticle /></PageTransition>} />
           <Route path="/resume" element={<PageTransition><Resume /></PageTransition>} />
           <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
           <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />

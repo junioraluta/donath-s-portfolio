@@ -285,3 +285,22 @@
   cursor: not-allowed;
   pointer-events: none;
 }
+
+/* ------------------------------------------
+   ARTICLE ILLUSTRATIONS
+   ------------------------------------------ */
+.pipeline-flow {
+  stroke-dasharray: 6 6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pipeline-flow {
+    animation: pipeline-flow 1.2s linear infinite;
+  }
+}
+
+@keyframes pipeline-flow {
+  to {
+    stroke-dashoffset: -12;
+  }
+}

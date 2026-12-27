@@ -7,10 +7,17 @@ import CategoryBadge from '../components/ui/CategoryBadge'
 import Button from '../components/ui/Button'
 import FadeIn from '../components/motion/FadeIn'
 import { StaggerContainer, StaggerItem } from '../components/motion/StaggerContainer'
+import PipelineCover from '../components/article/PipelineCover'
+import { article } from '../data/dataPipelineArticle'
 
 const categories = ['Operations', 'Leadership', 'Business Strategy', 'Data & Reporting']
 
 const insights = [
+  {
+    title: 'Operational Excellence in Modern Organizations',
+    category: 'Operations',
+    description: 'A future article exploring approaches to improving processes, efficiency, and service delivery in complex organizational environments.',
+  },
   {
     title: 'Building Efficient Operational Systems',
     category: 'Operations',
@@ -56,9 +63,12 @@ const Insights = () => {
           </FadeIn>
           <FadeIn delay={0.1}>
             <FeaturedInsight
-              title="Operational Excellence in Modern Organizations"
-              description="A future article exploring approaches to improving processes, efficiency, and service delivery in complex organizational environments."
-              category="Operations"
+              title={article.title}
+              description={article.summary}
+              category={article.category}
+              date={article.date}
+              href={article.path}
+              cover={<PipelineCover className="lg:h-full" />}
             />
           </FadeIn>
         </div>
